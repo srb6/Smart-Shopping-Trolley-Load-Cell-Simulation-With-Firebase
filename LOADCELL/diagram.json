@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "author": "Uri Shaked",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 28.8, "left": -52.76, "attrs": {} },
+    { "type": "wokwi-hx711", "id": "cell1", "top": 79.4, "left": 89, "attrs": { "type": "5kg" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:GND.2", "cell1:GND", "black", [ "v0", "h28.8" ] ],
+    [ "esp:3V3", "cell1:VCC", "green", [ "h-19.05", "v192", "h144" ] ],
+    [ "esp:21", "cell1:DT", "green", [ "h0" ] ],
+    [ "cell1:SCK", "esp:22", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
