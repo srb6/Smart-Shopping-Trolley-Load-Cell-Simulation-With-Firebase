@@ -12,8 +12,8 @@
 #define WIFI_PASSWORD ""
 
 // -------- Firebase Credentials --------
-#define API_KEY "AIzaSyA4ZaVn2iho6pnCjpzhUHFRhtDo8pBysMc"
-#define DATABASE_URL "https://epp32-f8673-default-rtdb.firebaseio.com/"
+#define API_KEY "API_KEY"
+#define DATABASE_URL "DATABASE_URL"
 
 // -------- HX711 Pins --------
 #define DOUT 21
